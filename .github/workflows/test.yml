@@ -51,7 +51,7 @@ jobs:
         with:
           path: ansible_collections/vladgh/samba
       - name: Molecule test
-        uses: gofrolist/molecule-action@a192d85b20414d15f257002f549633410a3d086c # v2.9.23
+        uses: gofrolist/molecule-action@0cba947537b06eb8cdb7fcc489d6bc4ec1d74081 # v2.9.24
         with:
           molecule_command: test
           molecule_options: --debug
