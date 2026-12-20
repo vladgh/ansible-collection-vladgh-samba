@@ -25,7 +25,7 @@ jobs:
           commit_message: "Update galaxy.yml for ${{ env.RELEASE_VERSION }}"
           file_pattern: galaxy.yml
       - name: Publish collection
-        uses: docker://ghcr.io/artis3n/ansible_galaxy_collection:v3.1.0@sha256:5f9cf265dbde4c8ed872cbf443cb397fd72b01aebd896978553f13acdc23f19b
+        uses: docker://ghcr.io/artis3n/ansible_galaxy_collection:v3.1.1@sha256:e944d79c72d83743ac337efafd9129946afec2394daeab4c6d8fd85b5955b0f8
         with:
           api_key: '${{ secrets.ANSIBLE_GALAXY_API_KEY }}'
           galaxy_version: '${{ env.RELEASE_VERSION }}'
